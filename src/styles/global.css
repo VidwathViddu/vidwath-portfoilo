@@ -139,7 +139,7 @@ a {
   /* Single source of truth: translucent liquid-glass surface */
   background: linear-gradient(
     135deg,
-    rgba(43, 32, 66, 0.42),
+    rgba(43, 32, 66, 0.62),
     rgba(20, 15, 35, 0.52)
   );
 
