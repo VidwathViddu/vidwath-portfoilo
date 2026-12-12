@@ -15,6 +15,26 @@ function Navbar() {
 
   const closeMenu = () => setMenuOpen(false);
 
+  const handleNavigation = (event, href) => {
+    event.preventDefault();
+    closeMenu();
+
+    const target = document.querySelector(href);
+
+    if (!target) return;
+
+    const offset = 115;
+    const targetPosition =
+      target.getBoundingClientRect().top +
+      window.scrollY -
+      offset;
+
+    window.scrollTo({
+      top: targetPosition,
+      behavior: "smooth",
+    });
+  };
+
   return (
     <motion.nav
       className="navbar"
@@ -22,24 +42,38 @@ function Navbar() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7, ease: "easeOut" }}
     >
-      <a href="#home" className="logo" onClick={closeMenu}>
+      <a
+        href="#home"
+        className="logo"
+        onClick={(event) => handleNavigation(event, "#home")}
+      >
         viddu<span>.dev</span>
       </a>
 
       <div className="nav-links">
         {links.map(([name, href]) => (
-          <a href={href} key={name}>{name}</a>
+          <a
+            href={href}
+            key={name}
+            onClick={(event) => handleNavigation(event, href)}
+          >
+            {name}
+          </a>
         ))}
       </div>
 
-      <a href="#contact" className="nav-contact">
+      <a
+        href="#contact"
+        className="nav-contact"
+        onClick={(event) => handleNavigation(event, "#contact")}
+      >
         Let's talk <ArrowUpRight size={15} />
       </a>
 
       <button
         type="button"
         className="mobile-menu-toggle"
-        onClick={() => setMenuOpen(prev => !prev)}
+        onClick={() => setMenuOpen((prev) => !prev)}
         aria-label={menuOpen ? "Close navigation" : "Open navigation"}
         aria-expanded={menuOpen}
       >
@@ -49,13 +83,20 @@ function Navbar() {
       {menuOpen && (
         <div className="mobile-nav-menu">
           {links.map(([name, href]) => (
-            <a href={href} key={name} onClick={closeMenu}>
+            <a
+              href={href}
+              key={name}
+              onClick={(event) => handleNavigation(event, href)}
+            >
               {name}
               <ArrowUpRight size={16} />
             </a>
           ))}
 
-          <a href="#contact" onClick={closeMenu}>
+          <a
+            href="#contact"
+            onClick={(event) => handleNavigation(event, "#contact")}
+          >
             Let's talk <ArrowUpRight size={16} />
           </a>
         </div>

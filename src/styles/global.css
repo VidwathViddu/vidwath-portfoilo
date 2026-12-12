@@ -1961,3 +1961,31 @@ section[id] {
     will-change: auto;
   }
 }
+/* NAVBAR — refined liquid glass */
+/* Premium translucent liquid-glass navbar */
+.navbar {
+  background: linear-gradient(
+    135deg,
+    rgba(43, 32, 66, 0.62),
+    rgba(20, 15, 35, 0.52)
+  );
+
+  backdrop-filter: blur(5px) saturate(220%);
+  -webkit-backdrop-filter: blur(5px) saturate(220%);
+
+  border: 1px solid rgba(220, 205, 255, 0.23);
+
+  box-shadow:
+    0 12px 45px rgba(0, 0, 0, 0.20),
+    inset 0 1px 0 rgba(255, 255, 255, 0.19);
+}
+/* Smooth section navigation */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 115px;
+}
+
+/* Keep section headings clear of fixed navbar */
+section[id] {
+  scroll-margin-top: 115px;
+}
