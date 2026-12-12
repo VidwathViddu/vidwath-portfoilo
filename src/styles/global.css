@@ -27,7 +27,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  scroll-padding-top: 115px;
 }
 
 body {
@@ -136,21 +136,22 @@ a {
   z-index: 99999;
   isolation: isolate;
 
-  /* Translucent glass surface */
-  background: rgba(30, 24, 48, 0.30);
+  /* Single source of truth: translucent liquid-glass surface */
+  background: linear-gradient(
+    135deg,
+    rgba(43, 32, 66, 0.42),
+    rgba(20, 15, 35, 0.52)
+  );
 
-  backdrop-filter: blur(45px) saturate(220%) contrast(110%);
-  -webkit-backdrop-filter: blur(45px) saturate(220%) contrast(110%);
+  backdrop-filter: blur(7px) saturate(290%);
+  -webkit-backdrop-filter: blur(7px) saturate(290%);
 
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  border-top-color: rgba(255, 255, 255, 0.48);
+  border: 1px solid rgba(220, 205, 255, 0.23);
   border-radius: 24px;
 
   box-shadow:
-    0 12px 40px rgba(0, 0, 0, 0.25),
-    0 0 35px rgba(139, 92, 246, 0.13),
-    inset 0 1px 2px rgba(255, 255, 255, 0.38),
-    inset 0 -1px 2px rgba(255, 255, 255, 0.08);
+    0 12px 45px rgba(0, 0, 0, 0.20),
+    inset 0 1px 0 rgba(255, 255, 255, 0.19);
 
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
@@ -478,7 +479,7 @@ h1 span {
 }
 
 section[id] {
-  scroll-margin-top: 100px;
+  scroll-margin-top: 115px;
 }
 
 .section-heading {
@@ -1428,16 +1429,6 @@ section[id] {
   }
 }
 
-/* SECTION NAVIGATION */
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 100px;
-}
-
-section[id] {
-  scroll-margin-top: 100px;
-}
 /* Cinematic flashlight effect */
 
 /* CINEMATIC FLASHLIGHT REVEAL */
@@ -1960,32 +1951,4 @@ section[id] {
   .visual-glow {
     will-change: auto;
   }
-}
-/* NAVBAR — refined liquid glass */
-/* Premium translucent liquid-glass navbar */
-.navbar {
-  background: linear-gradient(
-    135deg,
-    rgba(35, 25, 55, 0.76),
-    rgba(16, 12, 29, 0.72)
-  );
-
-  backdrop-filter: blur(4px) saturate(180%);
-  -webkit-backdrop-filter: blur(4px) saturate(180%);
-
-  border: 1px solid rgba(220, 205, 255, 0.22);
-
-  box-shadow:
-    0 12px 45px rgba(0, 0, 0, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.18);
-}
-/* Smooth section navigation */
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 115px;
-}
-
-/* Keep section headings clear of fixed navbar */
-section[id] {
-  scroll-margin-top: 115px;
 }
