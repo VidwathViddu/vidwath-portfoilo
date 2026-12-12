@@ -46,7 +46,7 @@ function Contact() {
         </p>
 
         <motion.a
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=vidwathtulasi@gmail.com&su=Let's%20Work%20Together"
+          href="mailto:vidwathtulasi@gmail.com?subject=Let's%20Work%20Together"
           className="contact-email-button"
           whileHover={{ scale: 1.04 }}
           whileTap={{ scale: 0.97 }}
