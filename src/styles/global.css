@@ -1966,18 +1966,18 @@ section[id] {
 .navbar {
   background: linear-gradient(
     135deg,
-    rgba(43, 32, 66, 0.42),
-    rgba(20, 15, 35, 0.32)
+    rgba(35, 25, 55, 0.76),
+    rgba(16, 12, 29, 0.72)
   );
 
-  backdrop-filter: blur(28px) saturate(220%);
-  -webkit-backdrop-filter: blur(28px) saturate(220%);
+  backdrop-filter: blur(4px) saturate(180%);
+  -webkit-backdrop-filter: blur(4px) saturate(180%);
 
-  border: 1px solid rgba(220, 205, 255, 0.23);
+  border: 1px solid rgba(220, 205, 255, 0.22);
 
   box-shadow:
-    0 12px 45px rgba(0, 0, 0, 0.20),
-    inset 0 1px 0 rgba(255, 255, 255, 0.19);
+    0 12px 45px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
 }
 /* Smooth section navigation */
 html {
