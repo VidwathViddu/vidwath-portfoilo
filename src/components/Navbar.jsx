@@ -47,7 +47,7 @@ function Navbar() {
         className="logo"
         onClick={(event) => handleNavigation(event, "#home")}
       >
-        viddu<span>.dev</span>
+        vidwath<span>.dev</span>
       </a>
 
       <div className="nav-links">
