@@ -1970,8 +1970,8 @@ section[id] {
     rgba(20, 15, 35, 0.52)
   );
 
-  backdrop-filter: blur(10px) saturate(220%);
-  -webkit-backdrop-filter: blur(10px) saturate(220%);
+  backdrop-filter: blur(18px) saturate(220%);
+  -webkit-backdrop-filter: blur(18px) saturate(220%);
 
   border: 1px solid rgba(220, 205, 255, 0.23);
 
