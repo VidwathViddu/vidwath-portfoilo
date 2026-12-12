@@ -1966,12 +1966,12 @@ section[id] {
 .navbar {
   background: linear-gradient(
     135deg,
-    rgba(43, 32, 66, 0.62),
-    rgba(20, 15, 35, 0.52)
+    rgba(43, 32, 66, 0.42),
+    rgba(20, 15, 35, 0.32)
   );
 
-  backdrop-filter: blur(18px) saturate(220%);
-  -webkit-backdrop-filter: blur(18px) saturate(220%);
+  backdrop-filter: blur(28px) saturate(220%);
+  -webkit-backdrop-filter: blur(28px) saturate(220%);
 
   border: 1px solid rgba(220, 205, 255, 0.23);
 
